@@ -1,0 +1,1 @@
+Ok good to know, if you link to google using Just google.com and then try and click on that without first setting up a page it just brings you to a create new page.
